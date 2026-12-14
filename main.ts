@@ -37,3 +37,8 @@ const posts = readPosts();
 const author = validate(posts);
 console.log(`day four: ${posts.length}/${TARGET} posts by @${author}`);
 posts.forEach((post, index) => console.log(`${index + 1}. ${post}`));
+console.log(
+  posts.length === TARGET
+    ? "complete set of four; ready for the final submission"
+    : `waiting on ${TARGET - posts.length} more hourly post(s)`,
+);
